@@ -1,0 +1,6 @@
+{
+  "name": "MY DAY AI",
+  "description": "AI-powered personal daily planner combining intelligent task scheduling, hourly timeblocking, habit tracking, focus timers, goals, and productivity analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
